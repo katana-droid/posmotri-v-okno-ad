@@ -29,6 +29,41 @@ html {
   display: flex;
 }
 
+.button {
+  background-color: transparent;
+  font-family: 'Fira Sans Condensed';
+  font-size: 18px;
+  font-weight: 700;
+  border: 1px solid #fff;
+  color: #fff;
+  padding: 6px 73.5px;
+}
+
+.search-form__submit-button {
+  align-self: center;
+}
+
+.more-button {
+  width: 100%;
+}
+
+.button:hover {
+  text-decoration: underline;
+}
+
+.button:active {
+  background-color: #545050;
+}
+
+.button:focus {
+  outline: none;
+}
+
+.button:focus-visible {
+  outline: 1px solid #fff;
+  outline-offset: 1px;
+}
+
 .content {
   width: 1140px;
   height: 534px;
