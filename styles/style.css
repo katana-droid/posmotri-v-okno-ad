@@ -84,6 +84,7 @@ html {
 }
 
 .result__video-container {
+  position: relative;
   width: 711px;
   height: 386px;
   margin-bottom: 16px;
@@ -200,6 +201,7 @@ html {
 }
 
 .content__list-container {
+  position: relative;
   display: flex;
   flex-direction: column;
   height: 298px;
